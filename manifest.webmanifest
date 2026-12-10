@@ -1,0 +1,11 @@
+{
+  "name": "NextBet7",
+  "short_name": "NextBet7",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820"
+}
